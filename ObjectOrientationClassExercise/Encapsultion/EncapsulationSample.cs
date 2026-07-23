@@ -18,6 +18,7 @@ namespace ObjectOrientationClassExercise.Encapsultion
                 Console.WriteLine($".............................");
                 Console.WriteLine($"Welcome {bankAccount.AccountHolder}");
                 Console.WriteLine($"Current Balance: {bankAccount.Balance}");
+                //currency function to format balance as currency is do
                 Console.WriteLine(".......................");
 
                 bool exitApp = false;
@@ -62,7 +63,7 @@ namespace ObjectOrientationClassExercise.Encapsultion
 
                             if (transactionResult == TransactionResult.Successful)
                             {
-                                Console.WriteLine($"Transaction Successful, your new balance is {bankAccount.Balance}");
+                                Console.WriteLine($"Transaction Successful, your new balance is {bankAccount.Balance}:C");
                             }
                             else
                             {
@@ -84,11 +85,11 @@ namespace ObjectOrientationClassExercise.Encapsultion
 
                             if (transactionResult == TransactionResult.Successful)
                             {
-                                Console.WriteLine($"Transaction Successful, your new balance is {bankAccount.Balance}");
+                                Console.WriteLine($"Transaction Successful, your new balance is {bankAccount.Balance}:C");
                             }
                             else if (transactionResult == TransactionResult.InsufficientFunds)
                             {
-                                Console.WriteLine($"Insufficient Funds, your current balance is {bankAccount.Balance}");
+                                Console.WriteLine($"Insufficient Funds, your current balance is {bankAccount.Balance}:C");
                             }
                             else
                             {
