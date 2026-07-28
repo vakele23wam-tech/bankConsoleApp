@@ -18,7 +18,7 @@ namespace ObjectOrientationClassExercise.Encapsultion
                 Console.WriteLine($".............................");
                 Console.WriteLine($"Welcome {bankAccount.AccountHolder}");
                 Console.WriteLine($"Current Balance: {bankAccount.Balance}");
-                //currency function to format balance as currency is do
+                
                 Console.WriteLine(".......................");
 
                 bool exitApp = false;
@@ -131,7 +131,7 @@ namespace ObjectOrientationClassExercise.Encapsultion
                         Console.WriteLine($"Goodbye, have a nice day {bankAccount.AccountHolder}");
                         exitApp = true;
                     }
-
+                    Console.WriteLine(); Console.WriteLine();
                     // bankAccount.MakeDeposit(4700, "Stipend", "UWC");
                     // Console.WriteLine(bankAccount.MakeDeposit(10000, "Salary", "Luvos"));
 
